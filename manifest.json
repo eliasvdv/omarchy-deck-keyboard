@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.eliasvdv.deck-keyboard",
+  "name": "Deck Keyboard",
+  "version": "1.0.0",
+  "author": "eliasvdv",
+  "license": "MIT",
+  "description": "A handheld-style on-screen keyboard you type on with two trackpads, controller buttons, mouse or touch.",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Service.qml" }
+}
