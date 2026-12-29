@@ -30,7 +30,7 @@ o.bind("SUPER + ALT + O", "Deck Keyboard", "omarchy-shell io.github.eliasvdv.dec
 deck_keyboard = ["omarchy-shell", "io.github.eliasvdv.deck-keyboard", "toggle"]
 
 [default.bind]
-"x.tap" = "command:deck_keyboard"
+"x.tap" = "command.deck_keyboard"
 ```
 
 ## Controls
@@ -52,7 +52,7 @@ With a mouse or finger, tap keys, hold them for accents and scroll the emoji pag
 
 ## Controllers
 
-Trackpad typing supports Valve's 2026 Steam Controller, over USB, Bluetooth or its puck. It was built and tested on the puck; other controllers are not read, but the mouse and touch controls work without one.
+Trackpad typing supports Valve's 2026 Steam Controller, over USB, Bluetooth or its puck. It was developed with the puck, so USB and Bluetooth are untested. Other controllers are not read, but the mouse and touch controls work without one.
 
 - Quit Steam first. While it runs it owns the controller, and has a keyboard of its own.
 - If the controller only acts as a mouse, hold its Menu button for about half a second to switch it to gamepad mode.
@@ -89,4 +89,4 @@ omarchy plugin validate .
 
 [MIT](LICENSE). Controller reading, virtual keyboard output and haptics are adapted from [Omarchy Steam Controller](https://github.com/rblalock/omarchy-steam-controller) (MIT). The emoji list is derived from [Unicode data files](https://www.unicode.org/license.txt), © 2024 Unicode, Inc.
 
-The layout and controls are modelled on the Steam Deck's keyboard. No Valve artwork, fonts, sounds or code are included. This project is not affiliated with or endorsed by Valve; Steam and Steam Deck are trademarks of Valve Corporation.
+The layout, sizes, colors and controls are modelled on the Steam Deck's keyboard. No Valve artwork, fonts, sounds or code are included. This project is not affiliated with or endorsed by Valve; Steam and Steam Deck are trademarks of Valve Corporation.
